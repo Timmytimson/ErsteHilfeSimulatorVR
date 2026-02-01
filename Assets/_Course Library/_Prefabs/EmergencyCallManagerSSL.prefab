@@ -1,0 +1,265 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4451643757054404902
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4451643757054404889}
+  - component: {fileID: 4451643757054404888}
+  - component: {fileID: 4451643757054404903}
+  m_Layer: 0
+  m_Name: EmergencyCallManagerSSL
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4451643757054404889
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4451643757054404902}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4451643757054404888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4451643757054404902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e42c7a253c7852439264bc30f5cd54e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  QnA:
+  - Question: 'SSL: Notruf der Feuerwehr und Rettungsdienst. Wo genau ist der <b>Notfallort</b>?'
+    Answers:
+    - "Ich befinde mich in Aalen an der Abbiegung von der Schulstra\xDFe in die Gartenstra\xDFe. "
+    - "Ich bin auf der Stra\xDFe!"
+    - Mein Name ist Alex, wer sind sie?
+    - Wir brauchen hier Hilfe!!1!!1
+    CorrectAnswer: 1
+  - Question: <b>Was ist</b> genau <b>passiert</b>?
+    Answers:
+    - "Gerade ist ein Fahrradfahrer einfach so zusammengebrochen und vom Fahrrad
+      gest\xFCrzt!"
+    - Jemand liegt auf dem Boden!
+    - "Ich wei\xDF nicht was passiert ist aber hier braucht jemand Hilfe!"
+    - Ich wollte wissen wer sie sind!1!1
+    CorrectAnswer: 1
+  - Question: Ist der Patient <b>bewusstlos</b>?
+    Answers:
+    - Ja, er ist nicht ansprechbar!
+    - "Ich wei\xDF nicht.."
+    - Woher soll ich das wissen?!?!
+    - Sie sind der Fachmann
+    CorrectAnswer: 1
+  - Question: "Was ist jetzt als n\xE4chstes zu tun?"
+    Answers:
+    - Atemkontrolle vornehmen
+    - Den Puls kontrollieren
+    - Handstand machen
+    - Tief durchatmen
+    CorrectAnswer: 1
+  - Question: "<b>Kontrollieren Sie jetzt seine Atmung.</b> \xDCberstrecken Sie dazu
+      seinen Kopf und achten Sie auf Atemger\xE4usche und Atembewegungen. (Blick
+      Richtung Thorax)"
+    Answers:
+    - Nein, er atmet nicht mehr
+    - "Ich h\xF6re den Wind pfeifen"
+    - "Die V\xF6gel zwitschern sch\xF6n"
+    - Ja, er atmet noch
+    CorrectAnswer: 4
+  - Question: " Wir werden den Patienten jetzt zusammen in die <b>Stabile Seitenlage</b>
+      bringen. Bleiben Sie dazu am Telefon. Ich sage Ihnen genau, was Sie tun sollen.
+      Hilfe kommt so schnell wie m\xF6glich. "
+    Answers:
+    - Alles klar. Ich bleibe am Telefon.
+    CorrectAnswer: 1
+  - Question: Knien Sie sich seitlich neben den Patienten. Achten Sie darauf, dass
+      seine Beine gerade ausgestreckt sind.
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "Legen Sie den nahen Arm rechtwinklig zum K\xF6rper mit der Handfl\xE4che
+      nach oben."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "F\xFChren Sie nun den fernen Arm \xFCber die Brust und halten Sie
+      den Handr\xFCcken gegen die Ihnen zugewandte Wange des Patienten."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "Greifen Sie mit der anderen Hand das gegen\xFCberliegende Bein knapp
+      \xFCber dem Knie und ziehen Sie es nach oben, wobei der Fu\xDF auf dem Boden
+      bleibt."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "W\xE4hrend Sie die Hand des Betroffenen weiterhin gegen die Wange
+      dr\xFCcken, ziehen Sie am entfernt liegenden Bein, um den Betroffenen auf die
+      Seite zu drehen."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "Richten Sie das oben liegende Bein so aus, dass H\xFCfte und Knie
+      jeweils rechtwinklig gebogen sind."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: Neigen Sie den Kopf nach hinten, um sicherzustellen, dass die Atemwege
+      offen bleiben.
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "Korrigieren Sie die Hand unter der Wange, wenn n\xF6tig, sodass der
+      Hals \xFCberstreckt bleibt und das Gesicht nach unten zeigt, um den Abfluss
+      von Fl\xFCssigkeiten aus dem Mund zu erm\xF6glichen."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "\xDCberpr\xFCfen Sie <b>regelm\xE4\xDFig</b>, ob eine normale Atmung
+      vorhanden ist."
+    Answers: []
+    CorrectAnswer: 0
+  - Question: "Lassen Sie den Betroffenen nur dann unbeaufsichtigt, wenn dies unbedingt
+      erforderlich ist, z. B. um sich um andere Betroffene zu k\xFCmmern"
+    Answers: []
+    CorrectAnswer: 0
+  answerButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  currentQuestion: 0
+  questionNumber: 0
+  CallPanel: {fileID: 0}
+  endOfCallPanel: {fileID: 0}
+  InstructionsPanel: {fileID: 0}
+  Notruf: {fileID: 0}
+  QuestionText: {fileID: 0}
+  questionAudios:
+  - {fileID: 8300000, guid: aad713b4d0ee9eb4da0499bfb53f2a74, type: 3}
+  - {fileID: 8300000, guid: 1bf81ac0f442886479671fc6e5c8e23a, type: 3}
+  - {fileID: 8300000, guid: 6abff6c2fd1ae16439d57a3009ade666, type: 3}
+  - {fileID: 8300000, guid: 4e9d9889485251f44baea6f01a91ead7, type: 3}
+  - {fileID: 8300000, guid: b0a781f639ba4cc4e958845d68b23910, type: 3}
+  - {fileID: 8300000, guid: 9df0854689eb562418c544f68bfd6f7a, type: 3}
+  - {fileID: 8300000, guid: 80b9c95f1eaf0a74fa2fb710cab64690, type: 3}
+  - {fileID: 8300000, guid: 0d3783b27464b934fa003af0091dab59, type: 3}
+  - {fileID: 8300000, guid: db2d8388845378743a81681d9460670e, type: 3}
+  - {fileID: 8300000, guid: 278ad75f840969f4090dd4e38c50ae36, type: 3}
+  - {fileID: 8300000, guid: 96397889ff486834d9b00ff441016a80, type: 3}
+  - {fileID: 8300000, guid: 7b59d13f3a1a933468e7ead1f486d43d, type: 3}
+  - {fileID: 8300000, guid: 043f96595360a58498a1e924ca82a01e, type: 3}
+  - {fileID: 8300000, guid: 6a23e9455a7a7a34d95506a5149bf83b, type: 3}
+  - {fileID: 8300000, guid: fb5aa8dc2a64cf5438faf2d4e20a8723, type: 3}
+  - {fileID: 8300000, guid: 3f2dccd08aacd4a438f16e24081531b2, type: 3}
+  howtoCanvas: {fileID: 0}
+  femaleCharacter: {fileID: 0}
+  sliderAnimationControl: {fileID: 0}
+  sliderObject: {fileID: 0}
+  sslManager: {fileID: 0}
+--- !u!82 &4451643757054404903
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4451643757054404902}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 743391f928756d04b8f514c4317d80aa, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
